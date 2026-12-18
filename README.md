@@ -7,7 +7,7 @@
 ## 🚀 Projects
 
 - **Ancora** — my main project: sends renewal reminders to insurance agencies, so no contract expires unnoticed.
-- **[OIJIH Assurances website](https://github.com/taha200322/oijih-assurances)** — bilingual (French/Arabic, RTL) website for an insurance broker, built with Next.js and deployed on Vercel. **[Live site](https://oijih-assurances.vercel.app)**
+- **OIJIH Assurances website** — bilingual (French/Arabic, RTL) website for an insurance broker, built with Next.js and deployed on Vercel. **[Live site](https://oijihassurances.com)**
 - **AssurMoi** — a Flutter app that keeps vehicle papers in one place and reminds you before they expire.
 - **RTrader** — a crypto trading platform. Paper (test) mode only.
 - **Arduino gas and temperature sensor** — built during prépa.
